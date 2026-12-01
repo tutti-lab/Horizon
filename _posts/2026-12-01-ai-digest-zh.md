@@ -13,8 +13,8 @@ kind: ai
 1. 智能体（20个项目｜GitHub 10｜PH 10）
 2. 数据（6个项目｜GitHub 6｜PH 0）
 3. 开源工具（5个项目｜GitHub 0｜PH 5）
-4. 开发工具（3个项目｜GitHub 0｜PH 3）
-5. 效率办公（2个项目｜GitHub 0｜PH 2）
+4. 开发工具（4个项目｜GitHub 0｜PH 4）
+5. 效率办公（1个项目｜GitHub 0｜PH 1）
 
 ## 分类项目看板
 
@@ -34,7 +34,7 @@ kind: ai
    - 核心能力：智能体、自动化
    - 看点：Episode 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表智能体方向继续升温
-其余项目：HKUDS/CLI-Anything；fastn；firecrawl/firecrawl；CadYam 等17个项目
+其余项目：HKUDS/CLI-Anything；fastn；firecrawl/firecrawl；Superserve 等17个项目
 
 ### 数据（6个项目｜GitHub 6｜PH 0）
 1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | GitHub #1
@@ -65,40 +65,36 @@ kind: ai
    - 核心能力：人工智能
    - 看点：MAI Cyber 2 Flash 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开源工具方向继续升温
-3. [Afterbuzz](https://www.producthunt.com/products/afterbuzz?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #13
+3. [Afterbuzz](https://www.producthunt.com/products/afterbuzz?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #15
    - 项目定位：Afterbuzz 是一个围绕开源工具的开源工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源工具
    - 看点：Afterbuzz 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开源工具方向继续升温
-其余项目：AdCtrl；HeyDot
+其余项目：HeyDot；AdCtrl
 
-### 开发工具（3个项目｜GitHub 0｜PH 3）
+### 开发工具（4个项目｜GitHub 0｜PH 4）
 1. [HeyArlo](https://www.producthunt.com/products/heyarlo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #6
    - 项目定位：HeyArlo 是一个围绕开发工具的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开发工具
    - 看点：HeyArlo 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-2. [Velocity CMS](https://www.producthunt.com/products/velocity-cms?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #14
+2. [Velocity CMS](https://www.producthunt.com/products/velocity-cms?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #12
    - 项目定位：Velocity CMS 是一个围绕开源、开发工具的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源、开发工具
    - 看点：Velocity CMS 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-3. [August Cyber](https://www.producthunt.com/products/august-cyber?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #16
+3. [August Cyber](https://www.producthunt.com/products/august-cyber?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #14
    - 项目定位：August Cyber 是一个围绕开源、开发工具的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源、开发工具
    - 看点：August Cyber 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
+其余项目：Stackpulse
 
-### 效率办公（2个项目｜GitHub 0｜PH 2）
+### 效率办公（1个项目｜GitHub 0｜PH 1）
 1. [6:30](https://www.producthunt.com/products/6-30?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #10
    - 项目定位：6:30 是一个围绕效率办公的效率办公项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公
    - 看点：6:30 在 Product Hunt 榜单靠前，说明方向有真实关注度
-   - 判断：代表效率办公方向继续升温
-2. [DeskFit](https://www.producthunt.com/products/deskfit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #20
-   - 项目定位：DeskFit 是一个围绕效率办公的效率办公项目，近期在 Product Hunt 榜单中的关注度较高
-   - 核心能力：效率办公
-   - 看点：DeskFit 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表效率办公方向继续升温
 
 ## 后续趋势判断
