@@ -49,12 +49,12 @@ kind: ai
    - 核心能力：数据、人工智能
    - 看点：jingyaogong/minimind 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表数据方向继续升温
-3. [cursor/plugins](https://github.com/cursor/plugins) | GitHub #5
-   - 项目定位：cursor/plugins 是一个围绕人工智能、开发工具、数据的数据项目，近期在 GitHub Trending 榜单中的关注度较高
-   - 核心能力：人工智能、开发工具
-   - 看点：cursor/plugins 在 GitHub 榜单靠前，说明方向有真实关注度
+3. [athletedata MCP](https://www.producthunt.com/products/athletedata-mcp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #4
+   - 项目定位：athletedata MCP 是一个围绕数据、人工智能的数据项目，近期在 Product Hunt 榜单中的关注度较高
+   - 核心能力：数据、人工智能
+   - 看点：athletedata MCP 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表数据方向继续升温
-其余项目：athletedata MCP；nginx/nginx；openvinotoolkit/openvino；toeverything/AFFiNE
+其余项目：cursor/plugins；nginx/nginx；openvinotoolkit/openvino；toeverything/AFFiNE
 
 ### 开发工具（4个项目｜GitHub 0｜PH 4）
 1. [Grok Build](https://www.producthunt.com/products/grok-build?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #6
