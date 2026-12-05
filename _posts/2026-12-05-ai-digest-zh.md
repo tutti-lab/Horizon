@@ -92,7 +92,7 @@ kind: ai
 其余项目：Padistry
 
 ### 开发工具（3个项目｜GitHub 0｜PH 3）
-1. [Propello](https://www.producthunt.com/products/propello-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #11
+1. [Propello](https://www.producthunt.com/products/propello-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #9
    - 项目定位：Propello 是一个围绕开发工具、人工智能的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开发工具、人工智能
    - 看点：Propello 在 Product Hunt 榜单靠前，说明方向有真实关注度
