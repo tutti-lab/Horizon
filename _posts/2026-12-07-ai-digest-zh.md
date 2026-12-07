@@ -21,7 +21,7 @@ kind: ai
 ## 分类项目看板
 
 ### 智能体（10个项目｜GitHub 7｜PH 3）
-1. [Mira](https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #2
+1. [Mira](https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #1
    - 项目定位：Mira 是一个围绕效率办公、开发工具、人工智能的智能体项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公、开发工具
    - 看点：Mira 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -44,15 +44,15 @@ kind: ai
    - 核心能力：人工智能、开发工具
    - 看点：Niko1221/Strata 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-2. [2026 Year in Code](https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #1
-   - 项目定位：2026 Year in Code 是一个围绕开发工具的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
-   - 核心能力：开发工具
-   - 看点：2026 Year in Code 在 Product Hunt 榜单靠前，说明方向有真实关注度
-   - 判断：代表开发工具方向继续升温
-3. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | GitHub #2
+2. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | GitHub #2
    - 项目定位：bitcoin/bitcoin 是一个围绕开发工具的开发工具项目，近期在 GitHub Trending 榜单中的关注度较高
    - 核心能力：开发工具
    - 看点：bitcoin/bitcoin 在 GitHub 榜单靠前，说明方向有真实关注度
+   - 判断：代表开发工具方向继续升温
+3. [2026 Year in Code](https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #2
+   - 项目定位：2026 Year in Code 是一个围绕开发工具的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
+   - 核心能力：开发工具
+   - 看点：2026 Year in Code 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
 其余项目：Rex by Superlogical；Human Required；Nibbu
 
@@ -62,7 +62,7 @@ kind: ai
    - 核心能力：效率办公
    - 看点：Spyfolio 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表效率办公方向继续升温
-2. [DirectConnect](https://www.producthunt.com/products/directconnect?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #13
+2. [DirectConnect](https://www.producthunt.com/products/directconnect?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #12
    - 项目定位：DirectConnect 是一个围绕效率办公的效率办公项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公
    - 看点：DirectConnect 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -103,7 +103,7 @@ kind: ai
    - 核心能力：人工智能、开发工具
    - 看点：debpalash/VoiceStudio 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表数据方向继续升温
-3. [musicrank](https://www.producthunt.com/products/musicrank?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #12
+3. [musicrank](https://www.producthunt.com/products/musicrank?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #13
    - 项目定位：musicrank 是一个围绕数据的数据项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：数据
    - 看点：musicrank 在 Product Hunt 榜单靠前，说明方向有真实关注度
