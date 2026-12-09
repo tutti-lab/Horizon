@@ -26,20 +26,20 @@ kind: ai
    - 核心能力：浏览器自动化、智能体
    - 看点：ChromeDevTools/chrome-devtools-mcp 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表智能体方向继续升温
-2. [Evals by Agnost AI](https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #1
-   - 项目定位：Evals by Agnost AI 是一个围绕智能体、开发工具、人工智能的智能体项目，近期在 Product Hunt 榜单中的关注度较高
-   - 核心能力：智能体、开发工具
-   - 看点：Evals by Agnost AI 在 Product Hunt 榜单靠前，说明方向有真实关注度
-   - 判断：代表智能体方向继续升温
-3. [helm/helm](https://github.com/helm/helm) | GitHub #2
+2. [helm/helm](https://github.com/helm/helm) | GitHub #2
    - 项目定位：helm/helm 是一个围绕智能体的智能体项目，近期在 GitHub Trending 榜单中的关注度较高
    - 核心能力：智能体
    - 看点：helm/helm 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表智能体方向继续升温
+3. [Evals by Agnost AI](https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #2
+   - 项目定位：Evals by Agnost AI 是一个围绕智能体、开发工具、人工智能的智能体项目，近期在 Product Hunt 榜单中的关注度较高
+   - 核心能力：智能体、开发工具
+   - 看点：Evals by Agnost AI 在 Product Hunt 榜单靠前，说明方向有真实关注度
+   - 判断：代表智能体方向继续升温
 其余项目：RinDig/icm-architect；Concourse；ruvnet/ruflo；Trigger.dev: Agent observability 等20个项目
 
 ### 开发工具（5个项目｜GitHub 2｜PH 3）
-1. [Buffy by Freebuff](https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #2
+1. [Buffy by Freebuff](https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #1
    - 项目定位：Buffy by Freebuff 是一个围绕效率办公、人工智能、编程的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公、人工智能
    - 看点：Buffy by Freebuff 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -80,7 +80,7 @@ kind: ai
    - 核心能力：设计创作
    - 看点：rancher/rancher 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表设计创作方向继续升温
-2. [Signal](https://www.producthunt.com/products/vouch-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #17
+2. [Signal](https://www.producthunt.com/products/vouch-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #16
    - 项目定位：Signal 是一个围绕设计创作、人工智能、视频的设计创作项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：设计创作、人工智能
    - 看点：Signal 在 Product Hunt 榜单靠前，说明方向有真实关注度
