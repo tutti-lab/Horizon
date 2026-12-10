@@ -10,17 +10,17 @@ kind: ai
 
 ## 分类热度榜
 
-1. 智能体（16个项目｜GitHub 10｜PH 6）
+1. 智能体（15个项目｜GitHub 10｜PH 5）
 2. 开源工具（5个项目｜GitHub 0｜PH 5）
 3. 效率办公（4个项目｜GitHub 0｜PH 4）
-4. 开发工具（3个项目｜GitHub 1｜PH 2）
+4. 开发工具（4个项目｜GitHub 1｜PH 3）
 5. 模型基础设施（2个项目｜GitHub 0｜PH 2）
 6. 数据（2个项目｜GitHub 1｜PH 1）
 7. 设计创作（1个项目｜GitHub 1｜PH 0）
 
 ## 分类项目看板
 
-### 智能体（16个项目｜GitHub 10｜PH 6）
+### 智能体（15个项目｜GitHub 10｜PH 5）
 1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | GitHub #1
    - 项目定位：ChromeDevTools/chrome-devtools-mcp 是一个围绕浏览器自动化、智能体的智能体项目，近期在 GitHub Trending 榜单中的关注度较高
    - 核心能力：浏览器自动化、智能体
@@ -36,7 +36,7 @@ kind: ai
    - 核心能力：智能体、人工智能
    - 看点：BitterSecurity/Decepticon 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表智能体方向继续升温
-其余项目：Switch AI；unslothai/unsloth；hindsightai/hindsight；ruvnet/ruflo 等13个项目
+其余项目：Switch AI；unslothai/unsloth；hindsightai/hindsight；ruvnet/ruflo 等12个项目
 
 ### 开源工具（5个项目｜GitHub 0｜PH 5）
 1. [Solid](https://www.producthunt.com/products/solid-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #1
@@ -62,7 +62,7 @@ kind: ai
    - 核心能力：效率办公、人工智能
    - 看点：Lenz 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表效率办公方向继续升温
-2. [Mina 2.0](https://www.producthunt.com/products/mina-meeting-assistant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #8
+2. [Mina 2.0](https://www.producthunt.com/products/mina-meeting-assistant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #9
    - 项目定位：Mina 2.0 是一个围绕效率办公、人工智能的效率办公项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公、人工智能
    - 看点：Mina 2.0 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -74,7 +74,7 @@ kind: ai
    - 判断：代表效率办公方向继续升温
 其余项目：Unison
 
-### 开发工具（3个项目｜GitHub 1｜PH 2）
+### 开发工具（4个项目｜GitHub 1｜PH 3）
 1. [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | GitHub #12
    - 项目定位：XiaomingX/ai-money-maker-handbook 是一个围绕开发工具、人工智能的开发工具项目，近期在 GitHub Trending 榜单中的关注度较高
    - 核心能力：开发工具、人工智能
@@ -90,6 +90,7 @@ kind: ai
    - 核心能力：开发工具、人工智能
    - 看点：Switch for Claude 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
+其余项目：StatsRaven
 
 ### 模型基础设施（2个项目｜GitHub 0｜PH 2）
 1. [Mistral Crashtral](https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #5
