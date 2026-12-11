@@ -62,7 +62,7 @@ kind: ai
    - 核心能力：开发工具、人工智能
    - 看点：XiaomingX/ai-money-maker-handbook 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-2. [Trunk Dynamic CI](https://www.producthunt.com/products/trunk-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #15
+2. [Trunk Dynamic CI](https://www.producthunt.com/products/trunk-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #13
    - 项目定位：Trunk Dynamic CI 是一个围绕开发工具的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开发工具
    - 看点：Trunk Dynamic CI 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -116,7 +116,7 @@ kind: ai
    - 判断：代表数据方向继续升温
 
 ### 设计创作（1个项目｜GitHub 0｜PH 1）
-1. [Spark](https://www.producthunt.com/products/spark-38f7809f-8353-4249-8ae1-fbce08eadf61?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #13
+1. [Spark](https://www.producthunt.com/products/spark-38f7809f-8353-4249-8ae1-fbce08eadf61?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #14
    - 项目定位：Spark 是一个围绕设计创作、设计 / 开发工具、效率办公的设计创作项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：设计创作、设计 / 开发工具
    - 看点：Spark 在 Product Hunt 榜单靠前，说明方向有真实关注度
