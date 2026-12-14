@@ -36,7 +36,7 @@ kind: ai
    - 核心能力：人工智能、开发工具
    - 看点：cloudflare/security-audit-skill 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表智能体方向继续升温
-其余项目：koala73/worldmonitor；KeygraphHQ/shannon；NousResearch/hermes-agent；Metroskop 等10个项目
+其余项目：koala73/worldmonitor；KeygraphHQ/shannon；Metroskop；NousResearch/hermes-agent 等10个项目
 
 ### 开发工具（6个项目｜GitHub 1｜PH 5）
 1. [Nimbra](https://www.producthunt.com/products/nimbra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #3
@@ -49,12 +49,12 @@ kind: ai
    - 核心能力：人工智能、开发工具
    - 看点：twobirdsfly/Hentai-Park 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-3. [DocsAlot Support Widget](https://www.producthunt.com/products/docsalot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #5
+3. [DocsAlot Support Widget](https://www.producthunt.com/products/docsalot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #4
    - 项目定位：DocsAlot Support Widget 是一个围绕开发工具、人工智能的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开发工具、人工智能
    - 看点：DocsAlot Support Widget 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-其余项目：Termphin；ScrubiMail；VORP
+其余项目：Termphin；ScrubiMail；Sitepeel
 
 ### 开源工具（5个项目｜GitHub 0｜PH 5）
 1. [CabinCRM](https://www.producthunt.com/products/cabincrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #2
@@ -80,7 +80,7 @@ kind: ai
    - 核心能力：效率办公、人工智能
    - 看点：SoftSync 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表效率办公方向继续升温
-2. [Matter Mail](https://www.producthunt.com/products/matter-mail?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #4
+2. [Matter Mail](https://www.producthunt.com/products/matter-mail?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #5
    - 项目定位：Matter Mail 是一个围绕效率办公、邮件的效率办公项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公、邮件
    - 看点：Matter Mail 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -109,7 +109,7 @@ kind: ai
    - 判断：代表数据方向继续升温
 
 ### 模型基础设施（1个项目｜GitHub 0｜PH 1）
-1. [Google MedGemma 2](https://www.producthunt.com/products/google?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #7
+1. [Google MedGemma 2](https://www.producthunt.com/products/google?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #8
    - 项目定位：Google MedGemma 2 是一个围绕模型基础设施、人工智能的模型基础设施项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：模型基础设施、人工智能
    - 看点：Google MedGemma 2 在 Product Hunt 榜单靠前，说明方向有真实关注度
