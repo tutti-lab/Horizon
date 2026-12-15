@@ -36,7 +36,7 @@ kind: ai
    - 核心能力：人工智能 / 智能体、智能体
    - 看点：abhinavxd/libredesk 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表智能体方向继续升温
-其余项目：DFIRST；Jason AI 2.0；openai/skills；Alishahryar1/free-claude-code 等12个项目
+其余项目：DFIRST；openai/skills；Jason AI 2.0；Alishahryar1/free-claude-code 等12个项目
 
 ### 开发工具（6个项目｜GitHub 3｜PH 3）
 1. [PixVerse V7](https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #2
@@ -49,7 +49,7 @@ kind: ai
    - 核心能力：开发工具
    - 看点：horizon-rust/horizon 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-3. [Monid: Free Social API](https://www.producthunt.com/products/monid?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #5
+3. [Monid: Free Social API](https://www.producthunt.com/products/monid?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #4
    - 项目定位：Monid: Free Social API 是一个围绕开发工具的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开发工具
    - 看点：Monid: Free Social API 在 Product Hunt 榜单靠前，说明方向有真实关注度
