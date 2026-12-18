@@ -103,7 +103,7 @@ kind: ai
    - 核心能力：开源工具、人工智能
    - 看点：SideChime 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开源工具方向继续升温
-2. [Maptera](https://www.producthunt.com/products/maptera?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #19
+2. [Maptera](https://www.producthunt.com/products/maptera?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #18
    - 项目定位：Maptera 是一个围绕开源工具的开源工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源工具
    - 看点：Maptera 在 Product Hunt 榜单靠前，说明方向有真实关注度
