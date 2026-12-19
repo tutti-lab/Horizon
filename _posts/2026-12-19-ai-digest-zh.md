@@ -43,12 +43,12 @@ kind: ai
    - 核心能力：开发工具、人工智能
    - 看点：Revolte 2.0 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-2. [OpenQodex](https://www.producthunt.com/products/openqodex?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #8
+2. [OpenQodex](https://www.producthunt.com/products/openqodex?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #7
    - 项目定位：OpenQodex 是一个围绕开源、开发工具、人工智能的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源、开发工具
    - 看点：OpenQodex 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-3. [Habit Spatial](https://www.producthunt.com/products/rtrvr-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #12
+3. [Habit Spatial](https://www.producthunt.com/products/rtrvr-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #11
    - 项目定位：Habit Spatial 是一个围绕开发工具、人工智能的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开发工具、人工智能
    - 看点：Habit Spatial 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -74,7 +74,7 @@ kind: ai
 其余项目：Copostr
 
 ### 开源工具（4个项目｜GitHub 0｜PH 4）
-1. [KADS](https://www.producthunt.com/products/kads?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #11
+1. [KADS](https://www.producthunt.com/products/kads?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #12
    - 项目定位：KADS 是一个围绕开源工具、人工智能的开源工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源工具、人工智能
    - 看点：KADS 在 Product Hunt 榜单靠前，说明方向有真实关注度
