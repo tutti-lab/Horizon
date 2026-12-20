@@ -67,7 +67,7 @@ kind: ai
    - 核心能力：开源工具、人工智能
    - 看点：ElevenLabs Voice Changer v2 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开源工具方向继续升温
-3. [HeyGen Identity Vault](https://www.producthunt.com/products/heygen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #9
+3. [HeyGen Identity Vault](https://www.producthunt.com/products/heygen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #8
    - 项目定位：HeyGen Identity Vault 是一个围绕隐私、人工智能、安全的开源工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：隐私、人工智能
    - 看点：HeyGen Identity Vault 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -104,7 +104,7 @@ kind: ai
    - 判断：代表模型基础设施方向继续升温
 
 ### 效率办公（1个项目｜GitHub 0｜PH 1）
-1. [Ginnel](https://www.producthunt.com/products/ginnel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #10
+1. [Ginnel](https://www.producthunt.com/products/ginnel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #11
    - 项目定位：Ginnel 是一个围绕效率办公的效率办公项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公
    - 看点：Ginnel 在 Product Hunt 榜单靠前，说明方向有真实关注度
