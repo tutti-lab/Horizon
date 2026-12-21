@@ -71,7 +71,7 @@ kind: ai
    - 核心能力：开源、开发工具
    - 看点：Upwind 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-其余项目：Codetik；Rocky
+其余项目：Rocky；Codetik
 
 ### 数据（5个项目｜GitHub 5｜PH 0）
 1. [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | GitHub #7
