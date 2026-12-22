@@ -90,7 +90,7 @@ kind: ai
    - 判断：代表开发工具方向继续升温
 
 ### 效率办公（2个项目｜GitHub 0｜PH 2）
-1. [Add to Sheets for Chrome](https://www.producthunt.com/products/add-to-sheets?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #18
+1. [Add to Sheets for Chrome](https://www.producthunt.com/products/add-to-sheets?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #19
    - 项目定位：Add to Sheets for Chrome 是一个围绕效率办公的效率办公项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公
    - 看点：Add to Sheets for Chrome 在 Product Hunt 榜单靠前，说明方向有真实关注度
