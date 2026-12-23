@@ -96,7 +96,7 @@ kind: ai
    - 核心能力：人工智能
    - 看点：LFM3-DFlash2 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表模型基础设施方向继续升温
-2. [Kimi K3.2 Flash](https://www.producthunt.com/products/kimi-ai-assistant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #14
+2. [Kimi K3.2 Flash](https://www.producthunt.com/products/kimi-ai-assistant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #13
    - 项目定位：Kimi K3.2 Flash 是一个围绕效率办公、人工智能的模型基础设施项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公、人工智能
    - 看点：Kimi K3.2 Flash 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -113,14 +113,14 @@ kind: ai
    - 核心能力：设计创作、人工智能
    - 看点：Tinct AI 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表设计创作方向继续升温
-2. [Eleven Lipsync](https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #9
+2. [Eleven Lipsync](https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #10
    - 项目定位：Eleven Lipsync 是一个围绕设计创作、人工智能、视频的设计创作项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：设计创作、人工智能
    - 看点：Eleven Lipsync 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表设计创作方向继续升温
 
 ### 效率办公（2个项目｜GitHub 0｜PH 2）
-1. [Tidy Pane](https://www.producthunt.com/products/tidy-pane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #10
+1. [Tidy Pane](https://www.producthunt.com/products/tidy-pane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #11
    - 项目定位：Tidy Pane 是一个围绕效率办公的效率办公项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公
    - 看点：Tidy Pane 在 Product Hunt 榜单靠前，说明方向有真实关注度
