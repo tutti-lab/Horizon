@@ -36,7 +36,7 @@ kind: ai
    - 核心能力：智能体
    - 看点：google/skills 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表智能体方向继续升温
-其余项目：Devin for iPhone and iPad；sickn33/agentic-awesome-skills；HKUDS/Vibe-Trading；google-research/harness2 等17个项目
+其余项目：sickn33/agentic-awesome-skills；Devin for iPhone and iPad；HKUDS/Vibe-Trading；google-research/harness2 等17个项目
 
 ### 开发工具（6个项目｜GitHub 3｜PH 3）
 1. [google/GNM](https://github.com/google/GNM) | GitHub #2
@@ -44,7 +44,7 @@ kind: ai
    - 核心能力：开发工具
    - 看点：google/GNM 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-2. [Cherrypick](https://www.producthunt.com/products/cherrypick-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #14
+2. [Cherrypick](https://www.producthunt.com/products/cherrypick-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #15
    - 项目定位：Cherrypick 是一个围绕设计 / 开发工具、开发工具、人工智能的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：设计 / 开发工具、开发工具
    - 看点：Cherrypick 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -85,7 +85,7 @@ kind: ai
    - 核心能力：效率办公、设计创作
    - 看点：RunEvr Collaborative Boards 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表设计创作方向继续升温
-3. [Ideogram 4.6 Layerize](https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #13
+3. [Ideogram 4.6 Layerize](https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #12
    - 项目定位：Ideogram 4.6 Layerize 是一个围绕人工智能的设计创作项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：人工智能
    - 看点：Ideogram 4.6 Layerize 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -102,7 +102,7 @@ kind: ai
    - 核心能力：效率办公、人工智能
    - 看点：Things MCP 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表效率办公方向继续升温
-3. [Tesla Dive](https://www.producthunt.com/products/tesla-dive?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #15
+3. [Tesla Dive](https://www.producthunt.com/products/tesla-dive?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #13
    - 项目定位：Tesla Dive 是一个围绕效率办公、开源的效率办公项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公、开源
    - 看点：Tesla Dive 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -114,14 +114,14 @@ kind: ai
    - 核心能力：开源工具、人工智能
    - 看点：YoLearn Live Tutor 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开源工具方向继续升温
-2. [HNPeek](https://www.producthunt.com/products/hnpeek?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #12
+2. [HNPeek](https://www.producthunt.com/products/hnpeek?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #14
    - 项目定位：HNPeek 是一个围绕开源工具的开源工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源工具
    - 看点：HNPeek 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开源工具方向继续升温
 
 ### 模型基础设施（1个项目｜GitHub 0｜PH 1）
-1. [Claude 3D Builds](https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #5
+1. [Claude 3D Builds](https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #4
    - 项目定位：Claude 3D Builds 是一个围绕设计 / 开发工具、模型基础设施、人工智能的模型基础设施项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：设计 / 开发工具、模型基础设施
    - 看点：Claude 3D Builds 在 Product Hunt 榜单靠前，说明方向有真实关注度
