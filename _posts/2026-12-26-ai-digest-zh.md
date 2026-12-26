@@ -10,8 +10,8 @@ kind: ai
 
 ## 分类热度榜
 
-1. 智能体（18个项目｜GitHub 13｜PH 5）
-2. 开发工具（8个项目｜GitHub 2｜PH 6）
+1. 智能体（20个项目｜GitHub 13｜PH 7）
+2. 开发工具（6个项目｜GitHub 2｜PH 4）
 3. 数据（4个项目｜GitHub 3｜PH 1）
 4. 开源工具（4个项目｜GitHub 0｜PH 4）
 5. 效率办公（2个项目｜GitHub 0｜PH 2）
@@ -19,7 +19,7 @@ kind: ai
 
 ## 分类项目看板
 
-### 智能体（18个项目｜GitHub 13｜PH 5）
+### 智能体（20个项目｜GitHub 13｜PH 7）
 1. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | GitHub #1
    - 项目定位：nextlevelbuilder/ui-ux-pro-max-skill 是一个围绕人工智能、智能体、Claude生态的智能体项目，近期在 GitHub Trending 榜单中的关注度较高
    - 核心能力：人工智能、智能体
@@ -35,9 +35,9 @@ kind: ai
    - 核心能力：人工智能、开发工具
    - 看点：google-gemini/demolab 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表智能体方向继续升温
-其余项目：google/skills；NVIDIA/NOCA；earendil-works/pi；LangChain raven-1 等15个项目
+其余项目：google/skills；NVIDIA/NOCA；earendil-works/pi；LangChain raven-1 等17个项目
 
-### 开发工具（8个项目｜GitHub 2｜PH 6）
+### 开发工具（6个项目｜GitHub 2｜PH 4）
 1. [Bun 1.5](https://www.producthunt.com/products/bun-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #2
    - 项目定位：Bun 1.5 是一个围绕开源、开发工具的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源、开发工具
@@ -53,7 +53,7 @@ kind: ai
    - 核心能力：人工智能
    - 看点：hacksider/Deep-Live-Cam 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-其余项目：Fixa 2.0；Diffkind；x119/OpenIHU；Swokei 等5个项目
+其余项目：Fixa 2.0；Diffkind；x119/OpenIHU
 
 ### 数据（4个项目｜GitHub 3｜PH 1）
 1. [Hunted Space 3](https://www.producthunt.com/products/hunted-space?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #3
