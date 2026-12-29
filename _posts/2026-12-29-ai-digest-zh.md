@@ -10,8 +10,8 @@ kind: ai
 
 ## 分类热度榜
 
-1. 智能体（13个项目｜GitHub 10｜PH 3）
-2. 开源工具（9个项目｜GitHub 0｜PH 9）
+1. 智能体（14个项目｜GitHub 10｜PH 4）
+2. 开源工具（8个项目｜GitHub 0｜PH 8）
 3. 效率办公（3个项目｜GitHub 0｜PH 3）
 4. 数据（3个项目｜GitHub 3｜PH 0）
 5. 设计创作（3个项目｜GitHub 0｜PH 3）
@@ -19,7 +19,7 @@ kind: ai
 
 ## 分类项目看板
 
-### 智能体（13个项目｜GitHub 10｜PH 3）
+### 智能体（14个项目｜GitHub 10｜PH 4）
 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | GitHub #1
    - 项目定位：Thysrael/Horizon 是一个围绕智能体、大模型的智能体项目，近期在 GitHub Trending 榜单中的关注度较高
    - 核心能力：智能体、大模型
@@ -35,25 +35,25 @@ kind: ai
    - 核心能力：智能体、人工智能 / 智能体
    - 看点：Panniantong/Agent-Reach 在 GitHub 榜单靠前，说明方向有真实关注度
    - 判断：代表智能体方向继续升温
-其余项目：sergebulaev/linkedin-skills；World Model for Agentic Commerce；opendatalab/MinerU；google-gemini/demolab 等10个项目
+其余项目：sergebulaev/linkedin-skills；World Model for Agentic Commerce；opendatalab/MinerU；google-gemini/demolab 等11个项目
 
-### 开源工具（9个项目｜GitHub 0｜PH 9）
+### 开源工具（8个项目｜GitHub 0｜PH 8）
 1. [AI Engineering from Scratch](https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #1
    - 项目定位：AI Engineering from Scratch 是一个围绕开源、开源工具、人工智能的开源工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源、开源工具
    - 看点：AI Engineering from Scratch 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开源工具方向继续升温
-2. [AIWriteBook](https://www.producthunt.com/products/aiwritebook?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #2
+2. [AIWriteBook](https://www.producthunt.com/products/aiwritebook?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #3
    - 项目定位：AIWriteBook 是一个围绕开源工具、人工智能的开源工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源工具、人工智能
    - 看点：AIWriteBook 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开源工具方向继续升温
-3. [NotClass](https://www.producthunt.com/products/notclass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #8
+3. [NotClass](https://www.producthunt.com/products/notclass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #9
    - 项目定位：NotClass 是一个围绕开源工具、人工智能的开源工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源工具、人工智能
    - 看点：NotClass 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开源工具方向继续升温
-其余项目：Grind；AI Visibility by Screpy；Intown；Kiwy 等6个项目
+其余项目：Grind；AI Visibility by Screpy；Intown；Kiwy 等5个项目
 
 ### 效率办公（3个项目｜GitHub 0｜PH 3）
 1. [Claude Cross-Project Messaging](https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #5
@@ -61,7 +61,7 @@ kind: ai
    - 核心能力：效率办公、人工智能
    - 看点：Claude Cross-Project Messaging 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表效率办公方向继续升温
-2. [Willow Notetaker for iOS](https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #9
+2. [Willow Notetaker for iOS](https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #8
    - 项目定位：Willow Notetaker for iOS 是一个围绕效率办公、人工智能的效率办公项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：效率办公、人工智能
    - 看点：Willow Notetaker for iOS 在 Product Hunt 榜单靠前，说明方向有真实关注度
@@ -100,14 +100,14 @@ kind: ai
    - 核心能力：设计 / 开发工具、设计创作
    - 看点：Year in Review 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表设计创作方向继续升温
-3. [Be Outside](https://www.producthunt.com/products/be-outside?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #19
-   - 项目定位：Be Outside 是一个围绕设计创作、人工智能的设计创作项目，近期在 Product Hunt 榜单中的关注度较高
-   - 核心能力：设计创作、人工智能
-   - 看点：Be Outside 在 Product Hunt 榜单靠前，说明方向有真实关注度
+3. [VidReel Genie](https://www.producthunt.com/products/vidreel-genie?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #19
+   - 项目定位：VidReel Genie 是一个围绕设计 / 开发工具、效率办公、设计创作的设计创作项目，近期在 Product Hunt 榜单中的关注度较高
+   - 核心能力：设计 / 开发工具、效率办公
+   - 看点：VidReel Genie 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表设计创作方向继续升温
 
 ### 开发工具（2个项目｜GitHub 0｜PH 2）
-1. [Conjuro](https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #3
+1. [Conjuro](https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #2
    - 项目定位：Conjuro 是一个围绕开发工具、人工智能的开发工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开发工具、人工智能
    - 看点：Conjuro 在 Product Hunt 榜单靠前，说明方向有真实关注度
