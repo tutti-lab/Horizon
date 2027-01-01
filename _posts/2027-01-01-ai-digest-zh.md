@@ -53,7 +53,7 @@ kind: ai
    - 核心能力：开发工具、人工智能
    - 看点：ActionMeshV2 by Meta 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开发工具方向继续升温
-其余项目：Clipanda；physicsdolphin/nv-uefi-unlocker；Sumora People API；IZITOK 等5个项目
+其余项目：Clipanda；IZITOK；physicsdolphin/nv-uefi-unlocker；Sumora People API 等5个项目
 
 ### 开源工具（4个项目｜GitHub 0｜PH 4）
 1. [Murror: Practice Care](https://www.producthunt.com/products/murror?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #6
@@ -91,7 +91,7 @@ kind: ai
    - 核心能力：设计 / 开发工具、开源
    - 看点：Unsloth Creative Studio 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表设计创作方向继续升温
-2. [WayCurve Icons](https://www.producthunt.com/products/waycurve-icons?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #12
+2. [WayCurve Icons](https://www.producthunt.com/products/waycurve-icons?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #13
    - 项目定位：WayCurve Icons 是一个围绕设计 / 开发工具、设计创作、人工智能的设计创作项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：设计 / 开发工具、设计创作
    - 看点：WayCurve Icons 在 Product Hunt 榜单靠前，说明方向有真实关注度
