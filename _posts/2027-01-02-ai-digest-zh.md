@@ -85,12 +85,12 @@ kind: ai
    - 判断：代表效率办公方向继续升温
 
 ### 开源工具（2个项目｜GitHub 0｜PH 2）
-1. [Autumn](https://www.producthunt.com/products/autumn-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #12
+1. [Autumn](https://www.producthunt.com/products/autumn-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #13
    - 项目定位：Autumn 是一个围绕开源工具、开源、人工智能的开源工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源工具、开源
    - 看点：Autumn 在 Product Hunt 榜单靠前，说明方向有真实关注度
    - 判断：代表开源工具方向继续升温
-2. [Audial Audio to MIDI](https://www.producthunt.com/products/audialmusic-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #19
+2. [Audial Audio to MIDI](https://www.producthunt.com/products/audialmusic-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+local+%28ID%3A+284519%29) | Product Hunt #20
    - 项目定位：Audial Audio to MIDI 是一个围绕开源工具、人工智能、音频的开源工具项目，近期在 Product Hunt 榜单中的关注度较高
    - 核心能力：开源工具、人工智能
    - 看点：Audial Audio to MIDI 在 Product Hunt 榜单靠前，说明方向有真实关注度
